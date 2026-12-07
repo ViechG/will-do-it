@@ -1,0 +1,14 @@
+# build artifacts
+.build/
+build/
+*.app
+.DS_Store
+*.xcuserstate
+
+# never commit live or local stores / secrets
+tasks.json
+tasks.json*
+*password*
+*credential*
+feishu.log
+*.preview-backup

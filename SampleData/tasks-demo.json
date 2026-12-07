@@ -1,0 +1,56 @@
+{
+  "feishuDone": [],
+  "feishuEvents": [],
+  "plans": [
+    {
+      "createdAt": 794793600.0,
+      "done": false,
+      "id": "1d7d9c33-ad46-47d1-999c-ae325b23c7a1",
+      "start": 794800800.0,
+      "title": "Demo: focus block — writing"
+    },
+    {
+      "createdAt": 794793900.0,
+      "done": false,
+      "id": "0c336bbc-bd0d-4e6a-a97b-84b45c0767a3",
+      "override": "whenever",
+      "start": 794829600.0,
+      "title": "Demo: walk outside"
+    }
+  ],
+  "tasks": [
+    {
+      "category": "normal",
+      "createdAt": 794797200.0,
+      "done": false,
+      "due": 794818800.0,
+      "id": "d59555d3-4928-43d2-86fc-b6a544846999",
+      "title": "Demo: draft weekly notes"
+    },
+    {
+      "category": "urgent",
+      "categoryOverride": true,
+      "createdAt": 794795400.0,
+      "done": false,
+      "due": 794806200.0,
+      "id": "0cc27a3d-8c8f-49ff-929c-d6400f030749",
+      "title": "Demo: review pull request"
+    },
+    {
+      "category": "whenever",
+      "createdAt": 794793600.0,
+      "done": false,
+      "due": null,
+      "id": "4ba314ce-0f58-437c-bcdf-a4544ee7985d",
+      "title": "Demo: water the plants"
+    },
+    {
+      "category": "whenever",
+      "createdAt": 794790000.0,
+      "done": true,
+      "due": null,
+      "id": "194360bb-51df-41c1-874d-8de4a3fa0921",
+      "title": "Demo: archive old screenshots"
+    }
+  ]
+}
